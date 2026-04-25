@@ -66,6 +66,14 @@ If you don't give the skill enough specifics — actual numbers, what failed, ti
 
 The rules are based on pattern-matching against Reddit posts that worked vs ones that flopped, not on A/B data from running the skill itself. If you use it and find tells the skill misses, or rules that produce bad output, open an issue or PR.
 
+## Credits
+
+The original idea for this skill came from a Reddit post by [u/Capable_Document3744](https://www.reddit.com/user/Capable_Document3744/), a SaaS founder who wrote up their experience using Reddit as a distribution channel — generating 273K impressions in 4 weeks from a 5-year-old account, after ignoring Reddit for years in favor of LinkedIn. Their post broke down what actually works on Reddit: account age, the first 30-minute window, posting to fewer subreddits at a time, and writing from genuine experience instead of thought leadership.
+
+Several of the rules in this skill are direct lessons from that post — particularly around subreddit selection, the early-engagement window, and the principle that Reddit "rewards genuine experience" because "you can't fake having lived something." Full credit to them for the original observations.
+
+This skill takes those lessons and adds the layer they didn't need to write about (because they're a human posting their own story): the AI-writing tells that get LLM-generated posts buried, and the self-audit step needed to remove them.
+
 ## License
 
 MIT
